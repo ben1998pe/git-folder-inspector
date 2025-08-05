@@ -32,7 +32,7 @@ class GitFolderInspector:
                 ['git'] + cmd_args,
                 capture_output=True,
                 text=True,
-                cwd=cwd or self.folder_path.parent,
+                cwd=cwd or self.folder_path,
                 check=True
             )
             return result.stdout.strip()
